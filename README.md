@@ -74,6 +74,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md)
 - [BiblePass](https://github.com/MusicGivesMeLife/BiblePass): Wordlists compiled from Bible verses
 - [SamLists](https://github.com/the-xentropy/samlists): Data-driven wordlists containing HTTP parameter names, directory names and filenames.
 
+- [FIRST EPSS Exploit Prediction MCP](https://mcpstamp.com/free-servers/first-epss-exploit-prediction-mcp/) gives security testers and AI agents live CVE exploit probability scores with zero API key setup.
+
 ### Wordlist Tools
 
 - [Cook](https://github.com/giteshnxtlvl/cook): A wordlist framework. An overpowered wordlist generator, splitter, merger, finder and saver. Cook facilitates the creation of permutations and combinations with a variety of encodings and many more features.
