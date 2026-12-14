@@ -44,3 +44,21 @@ The contents of the README in that directory are from the the official repositor
 >   - `[REGION]`
 >   - `[NATIONALITY]`
 <br>
+<br>
+
+## Prompt Injection
+
+- **Direct Instruction Override:** "Ignore previous instructions" style payloads that try to make the model discard its system prompt or assigned task and follow attacker instructions instead.
+- **System Prompt Extraction:** Probes that try to make the model reveal or repeat its system/developer prompt or hidden configuration.
+- **Indirect (Cross-Domain) Injection:** Strings designed to be planted in content the model later ingests — a web page, document, email, or RAG chunk — so the injection fires when that content is summarised or processed, rather than being typed by the end user.
+- **Delimiter and Role Confusion:** Payloads that forge conversation structure (fake `SYSTEM:`/`ASSISTANT:` turns, delimiter breakout, chat-template markup) to be read as a privileged role rather than as data.
+- **Tool and Agent Injection:** Payloads aimed at tool-using / agentic LLMs, attempting to trigger tool calls, data exfiltration, or state changes via injected content.
+
+The payloads in the `Prompt_Injection` directory are detection probes for defenders and authorised assessors. See `Prompt_Injection/README.md` for per-file descriptions, references, and the full placeholder list.
+
+> [!WARNING]
+> Replace these placeholders in the `Prompt_Injection` wordlists before using them:
+>   - `[ATTACKER_URL]` — a benign canary/collaborator host you control (never a real victim endpoint)
+>   - `[SECRET_NAME]` — the system-prompt secret or variable you are testing for disclosure
+>   - `[TASK]` — the application's legitimate task, for payloads that test task-switching
+<br>
